@@ -49,21 +49,21 @@ const thalles = {
       <a href="https://cardapio-sorveteria-rocha.vercel.app/">Live</a> · <a href="https://github.com/SorveteriaRocha/cardapio-sorveteria-rocha">Code</a>
     </td>
     <td width="50%" valign="top">
-      <h4>🧮 Python Calculator</h4>
-      <p>Terminal calculator built to practice Python fundamentals: conditionals, loops, input handling, type conversion and division-by-zero checks.</p>
-      <a href="https://github.com/thallesdevv/calculadora-python">Code</a>
+      <h4>🪵 Madeireira Mirai</h4>
+      <p>Website for a lumber and building-materials store in São Sebastião, SP, featuring an interactive 3D deck simulator.</p>
+      <a href="https://miraimadeireira.vercel.app/">Live</a> · <a href="https://github.com/miraimadeireira/site-mirai">Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4>🧮 Python Calculator</h4>
+      <p>Terminal calculator built to practice Python fundamentals: conditionals, loops, input handling, type conversion and division-by-zero checks.</p>
+      <a href="https://github.com/thallesdevv/calculadora-python">Code</a>
+    </td>
+    <td width="50%" valign="top">
       <h4>🧑‍💻 Portfolio</h4>
       <p>Personal website in Portuguese and English, with light/dark mode and a downloadable resume.</p>
       <a href="https://thalles-oliveira.vercel.app/">Live</a> · <a href="https://github.com/thallesdevv/thalles-portfolio">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚡ Zentra</h4>
-      <p>Digital studio for custom websites, apps and systems.</p>
-      <a href="https://www.zentrasistemas.com.br/">Live</a>
     </td>
   </tr>
 </table>
