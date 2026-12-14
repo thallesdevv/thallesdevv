@@ -57,12 +57,12 @@ const thalles = {
   <tr>
     <td width="50%" valign="top">
       <h4>🧮 Python Calculator</h4>
-      <p>Terminal calculator built to practice Python fundamentals: conditionals, loops, input handling, type conversion and division-by-zero checks.</p>
+      <p>Terminal calculator built to practice Python fundamentals, with input validation, unit tests, type hints and CI on GitHub Actions.</p>
       <a href="https://github.com/thallesdevv/calculadora-python">Code</a>
     </td>
     <td width="50%" valign="top">
       <h4>🧑‍💻 Portfolio</h4>
-      <p>Personal website in Portuguese and English, with light/dark mode and a downloadable resume.</p>
+      <p>Terminal-style personal website in Portuguese and English, with interactive commands and a downloadable resume.</p>
       <a href="https://thalles-oliveira.vercel.app/">Live</a> · <a href="https://github.com/thallesdevv/thalles-portfolio">Code</a>
     </td>
   </tr>
