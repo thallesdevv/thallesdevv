@@ -1,32 +1,29 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:F6C31C&height=180&section=header&text=Thalles%20Oliveira&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%C2%B7%20Software%20Engineering%20Student&descAlignY=58&descSize=16" alt="Thalles Oliveira" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10151F,100:97B5D8&height=180&section=header&text=Thalles%20Oliveira&fontSize=42&fontColor=E6ECF4&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%C2%B7%20Tier%201%20IT%20Support&descAlignY=58&descSize=16" alt="Thalles Oliveira" />
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=F6C31C&center=true&vCenter=true&width=520&lines=I+build+custom+websites%2C+apps+and+systems;From+planning+to+code;Clean+interfaces+that+work+on+any+screen" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=97B5D8&center=true&vCenter=true&width=560&lines=Software+Engineering+Student;Tier+1+IT+Support+%40+Prefeitura+de+Ilhabela;Python+%C2%B7+JavaScript+%C2%B7+Git+%26+GitHub" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://thalles-oliveira.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://thalles-oliveira.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-10151F?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/thallessoliveira/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.zentrasistemas.com.br/"><img src="https://img.shields.io/badge/-Zentra-F6C31C?style=flat-square&logoColor=black" alt="Zentra" /></a>
-  <img src="https://komarev.com/ghpvc/?username=thallesdevv&style=flat-square&color=0F172A&label=profile+views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=thallesdevv&style=flat-square&color=36649A&label=profile+views" alt="Profile views" />
 </p>
 
 ---
 
-### `> whoami`
+### `thalles@ilhabela:~$ whoami`
 
 ```js
 const thalles = {
-  role:        "Web Developer",
+  role:        "Software Engineering Student",
   education:   "Software Engineering @ Centro Universitário Módulo",
-  currently:   [
-    "Web Development Intern @ Fluvi Soluções Digitais",
-    "IT Support Intern @ Ilhabela City Hall",
-  ],
+  currently:   "Tier 1 IT Support @ Prefeitura de Ilhabela",
+  stack:       ["Python", "JavaScript", "Git", "GitHub"],
   focus:       "Custom websites, apps and systems with clean, responsive UIs",
-  learning:    ["Python"],
   location:    "Ilhabela, SP – Brazil 🏝️",
   openTo:      "new opportunities & freelance projects",
 };
@@ -34,29 +31,36 @@ const thalles = {
 
 ---
 
-### `> stack`
+### `thalles@ilhabela:~$ stack`
 
-| Frontend | Languages | Tools & Deploy |
-|:---:|:---:|:---:|
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+| Languages | Tools |
+|:---:|:---:|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
 ---
 
-### `> projects`
+### `thalles@ilhabela:~$ projects`
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>🍦 Sorvetes Rocha Menu</h4>
       <p>Interactive digital menu for a traditional ice cream shop (since 1947): search, filters, real-time opening hours, animations and product photos.</p>
-      <a href="https://cardapio-sorveteria-rocha.vercel.app/">Live</a> · <a href="https://github.com/thallesdevv/cardapio-sorveteria-rocha">Code</a>
+      <a href="https://cardapio-sorveteria-rocha.vercel.app/">Live</a> · <a href="https://github.com/SorveteriaRocha/cardapio-sorveteria-rocha">Code</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <h4>🧮 Python Calculator</h4>
+      <p>Terminal calculator built to practice Python fundamentals: conditionals, loops, input handling, type conversion and division-by-zero checks.</p>
+      <a href="https://github.com/thallesdevv/calculadora-python">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🧑‍💻 Portfolio</h4>
       <p>Personal website in Portuguese and English, with light/dark mode and a downloadable resume.</p>
       <a href="https://thalles-oliveira.vercel.app/">Live</a> · <a href="https://github.com/thallesdevv/thalles-portfolio">Code</a>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h4>⚡ Zentra</h4>
       <p>Digital studio for custom websites, apps and systems.</p>
       <a href="https://www.zentrasistemas.com.br/">Live</a>
@@ -66,17 +70,17 @@ const thalles = {
 
 ---
 
-### `> activity`
+### `thalles@ilhabela:~$ activity`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=thallesdevv&theme=midnight-purple&hide_border=true&background=0F172A&ring=F6C31C&fire=F6C31C&currStreakLabel=F6C31C" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=thallesdevv&theme=dark&hide_border=true&background=10151F&ring=97B5D8&fire=DA9A72&currStreakNum=E6ECF4&sideNums=E6ECF4&currStreakLabel=97B5D8&sideLabels=8A97AD&dates=8A97AD&stroke=2C3648" alt="GitHub streak" />
 </p>
 
 ---
 
 <p align="center">
   <b>Got an idea you want to bring to life?</b><br/>
-  Let's talk → <a href="https://thalles-oliveira.vercel.app/">portfolio</a> · <a href="https://www.linkedin.com/in/thallessoliveira/">LinkedIn</a>
+  Let's talk → <a href="https://thalles-oliveira.vercel.app/">portfolio</a> · <a href="https://www.linkedin.com/in/thallessoliveira/">LinkedIn</a> · <a href="https://www.zentrasistemas.com.br/">Zentra</a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F6C31C,100:0F172A&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:97B5D8,100:10151F&height=100&section=footer" alt="" />
