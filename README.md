@@ -62,7 +62,7 @@ const thalles = {
     </td>
     <td width="50%" valign="top">
       <h4>🧑‍💻 Portfolio</h4>
-      <p>Terminal-style personal website in Portuguese and English, with interactive commands and a downloadable resume.</p>
+      <p>Personal website in Portuguese and English, built around real client projects, with a downloadable resume.</p>
       <a href="https://thalles-oliveira.vercel.app/">Live</a> · <a href="https://github.com/thallesdevv/thalles-portfolio">Code</a>
     </td>
   </tr>
